@@ -60,7 +60,7 @@ export default async (request) => {
           Authorization: `Bearer ${apiKey}`
         },
         body: JSON.stringify({
-          model: "gpt-5-mini",
+         model: "gpt-5.4-mini",
 
           reasoning: {
             effort: "low"
